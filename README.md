@@ -93,7 +93,7 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| [tv-guard](https://github.com/shuying-code/tv-guard) | 儿童电视距离守护：YOLOv8n 全人体检测 + 近区判定 + 语音提醒 + 电视暂停/遮挡（Rust，Windows MSMF 实机验证；macOS/Linux 为 RTSP/Mock 构建） |
+| [tv-guard](https://github.com/shuying-code/tv-guard) | 儿童电视距离守护：YOLOv8n 全人体检测 + 近区判定 + 语音提醒 + 电视暂停/遮挡（Rust，Windows 主支持；USB/登录启动实机验证） |
 | [postman-rs](https://github.com/shuying-code/postman-rs) | 本地化、无账号、无付费的 Postman 风格 API 客户端（Rust CLI + egui GUI，兼容 Postman Collection v2.1） |
 | [navicat-rs](https://github.com/shuying-code/navicat-rs) | 跨平台数据库管理客户端（Rust + egui）：多引擎、6 套主题、全部功能免费开放 |
 | [rwms](https://github.com/shuying-code/rwms) | Rust 仓库管理系统（Axum + SeaORM + SQLite）：单二进制、内嵌数据库、跨平台 |
