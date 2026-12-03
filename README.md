@@ -76,7 +76,7 @@
 - 🔊 **分级语音提醒**：先提醒，宽限期后仍不离开才暂停电视；离开后自动恢复。
 - 📺 **电视/盒子联动**：Android TV/盒子 ADB、Roku、HTTP Webhook、HDMI-CEC 命令模板；支持主页/黑屏/图片遮挡。
 - 🖥 **本地 Web 控制台**：实时预览、近区标定、状态机、事件流、测试语音/暂停/遮挡/恢复。
-- 🪟 **Windows 后台运行**：登录隐藏启动、Windows 服务、单实例互斥与崩溃恢复；macOS/Linux 提供 RTSP/Mock 构建。
+- 🪟 **Windows 后台运行**：登录隐藏启动（已实测）、Windows 服务（已实现，未独立验收）、单实例互斥与崩溃恢复；macOS/Linux 提供 RTSP/Mock 构建。
 
 <p align="center">
   <a href="https://github.com/shuying-code/tv-guard/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/tv-guard?color=blue&label=%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88"></a>
@@ -93,7 +93,7 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| [tv-guard](https://github.com/shuying-code/tv-guard) | 儿童电视距离守护：YOLOv8n 全人体检测 + 近区判定 + 语音提醒 + 电视暂停/遮挡（Rust，Windows 实机验证） |
+| [tv-guard](https://github.com/shuying-code/tv-guard) | 儿童电视距离守护：YOLOv8n 全人体检测 + 近区判定 + 语音提醒 + 电视暂停/遮挡（Rust，Windows MSMF 实机验证；macOS/Linux 为 RTSP/Mock 构建） |
 | [postman-rs](https://github.com/shuying-code/postman-rs) | 本地化、无账号、无付费的 Postman 风格 API 客户端（Rust CLI + egui GUI，兼容 Postman Collection v2.1） |
 | [navicat-rs](https://github.com/shuying-code/navicat-rs) | 跨平台数据库管理客户端（Rust + egui）：多引擎、6 套主题、全部功能免费开放 |
 | [rwms](https://github.com/shuying-code/rwms) | Rust 仓库管理系统（Axum + SeaORM + SQLite）：单二进制、内嵌数据库、跨平台 |
