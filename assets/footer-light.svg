@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="img" aria-label="Footer">
+  <defs>
+    <linearGradient id="fw-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#1f883d" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0.10"/>
+    </linearGradient>
+    <clipPath id="fc-light"><rect width="1200" height="90" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#fc-light)">
+    <rect width="1200" height="90" fill="#f6f8fa"/>
+    <path d="M0,26 C260,64 520,2 820,40 C990,62 1100,18 1200,32 L1200,90 L0,90 Z" fill="url(#fw-light)"/>
+    <text x="600" y="64" text-anchor="middle" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif" font-size="13" letter-spacing="1">🦀 Rust · 🤖 Kotlin · 🍎 Swift · Local-First · Open Source</text>
+    <rect x="0.5" y="0.5" width="1199" height="89" rx="10" fill="none" stroke="#d0d7de" stroke-width="1"/>
+  </g>
+</svg>

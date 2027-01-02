@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="疏影 · shuying-code">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#eef3f8"/>
+    </linearGradient>
+    <radialGradient id="glow-blue-l" cx="18%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-purple-l" cx="84%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#8250df" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="50%" stop-color="#1f883d"/>
+      <stop offset="100%" stop-color="#8250df"/>
+    </linearGradient>
+    <linearGradient id="wave-1-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#1f883d" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="wave-2-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#8250df" stop-opacity="0.06"/>
+    </linearGradient>
+    <clipPath id="card-clip-l">
+      <rect x="0" y="0" width="1200" height="240" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-l)">
+    <rect width="1200" height="240" fill="url(#bg-light)"/>
+    <rect width="1200" height="240" fill="url(#glow-blue-l)"/>
+    <rect width="1200" height="240" fill="url(#glow-purple-l)"/>
+
+    <path d="M0,185 C180,145 340,210 560,175 C780,140 960,198 1200,158 L1200,240 L0,240 Z" fill="url(#wave-1-l)"/>
+    <path d="M0,204 C220,176 410,224 660,192 C890,164 1040,214 1200,184 L1200,240 L0,240 Z" fill="url(#wave-2-l)"/>
+
+    <circle cx="1060" cy="48" r="1.8" fill="#0969da" opacity="0.35"/>
+    <circle cx="1095" cy="76" r="1.2" fill="#57606a" opacity="0.25"/>
+    <circle cx="1018" cy="66" r="1.2" fill="#8250df" opacity="0.30"/>
+    <circle cx="145" cy="54" r="1.4" fill="#1f883d" opacity="0.30"/>
+
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line-l)"/>
+
+    <text x="600" y="88" text-anchor="middle" fill="#1f2328" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="38" font-weight="700" letter-spacing="1.5">疏影 · shuying-code</text>
+    <text x="600" y="126" text-anchor="middle" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" letter-spacing="0.8">疏影横斜水清浅，暗香浮动月黄昏 · 以代码为笔，写自己的山水</text>
+
+    <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600">
+      <rect x="304" y="152" width="142" height="30" rx="15" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="322" cy="167" r="4" fill="#d1242f"/>
+      <text x="381" y="171.5" text-anchor="middle" fill="#1f2328">Systems &amp; Rust</text>
+
+      <rect x="460" y="152" width="146" height="30" rx="15" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="478" cy="167" r="4" fill="#0969da"/>
+      <text x="539" y="171.5" text-anchor="middle" fill="#1f2328">Cross-Platform</text>
+
+      <rect x="620" y="152" width="118" height="30" rx="15" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="638" cy="167" r="4" fill="#1f883d"/>
+      <text x="686" y="171.5" text-anchor="middle" fill="#1f2328">Local-First</text>
+
+      <rect x="752" y="152" width="144" height="30" rx="15" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="770" cy="167" r="4" fill="#8250df"/>
+      <text x="830" y="171.5" text-anchor="middle" fill="#1f2328">Zero Telemetry</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1199" height="239" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+  </g>
+</svg>
