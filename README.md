@@ -1,3 +1,5 @@
+<a id="readme-top"></a>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
@@ -8,28 +10,68 @@
   <br />
 
   <p>
-    <a href="https://github.com/shuying-code?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/shuying-code?label=Followers&style=flat-square&color=2f6fed" /></a>
-    <a href="https://github.com/shuying-code?tab=repositories"><img alt="Total Stars" src="https://img.shields.io/github/stars/shuying-code?affiliations=OWNER&style=flat-square&color=f59e0b&label=Stars" /></a>
-    <a href="https://github.com/shuying-code?tab=repositories"><img alt="Public Projects" src="https://img.shields.io/badge/开源项目-10%20个仓库-10b981?style=flat-square" /></a>
-    <img alt="Local-First" src="https://img.shields.io/badge/理念-Local--First%20%C2%B7%20无遥测-6e7681?style=flat-square" />
+    <i>「疏影横斜水清浅，暗香浮动月黄昏。」</i><br />
+    <b>以代码为笔，写自己的山水 —— 专注于 Rust 系统工具、端到端加密网络与跨平台原生体验。</b>
   </p>
 
   <p>
+    <a href="https://github.com/shuying-code?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/shuying-code?label=Followers&style=flat-square&color=2f6fed" /></a>
+    <a href="https://github.com/shuying-code?tab=repositories"><img alt="Total Stars" src="https://img.shields.io/github/stars/shuying-code?affiliations=OWNER&style=flat-square&color=f59e0b&label=Stars" /></a>
+    <a href="https://github.com/shuying-code?tab=repositories"><img alt="Public Projects" src="https://img.shields.io/badge/公开项目-10%20个仓库-10b981?style=flat-square" /></a>
+    <img alt="Local-First" src="https://img.shields.io/badge/理念-Local--First%20%C2%B7%20零遥测-6e7681?style=flat-square" />
+  </p>
+
+  <p>
+    <a href="#-核心指标"><b>核心指标</b></a> ·
     <a href="#-精选旗舰项目"><b>精选旗舰</b></a> ·
     <a href="#-界面预览"><b>界面预览</b></a> ·
+    <a href="#-开源生态全景"><b>生态全景</b></a> ·
     <a href="#-全部公开项目矩阵"><b>项目矩阵</b></a> ·
     <a href="#-项目详细架构按需展开"><b>架构详情</b></a> ·
     <a href="#-技术栈与工程支柱"><b>技术栈</b></a> ·
-    <a href="#-数据面板与活跃动态"><b>数据与动态</b></a> ·
-    <a href="#-交流与反馈"><b>交流反馈</b></a>
+    <a href="#-数据面板与活跃动态"><b>数据动态</b></a>
   </p>
 </div>
 
 ---
 
-- 🔭 **当前聚焦**：**Rust 系统工具**、**端到端加密网络**、**跨平台原生桌面（egui）与移动端（Kotlin / Swift）**
-- 🧭 **工程原则**：坚持 **DDD 四层架构 + 多 Crate 并行 Cargo Workspace**；偏爱 **本地优先、无账号、无订阅、无遥测** 的实用软件
-- 🚀 **交付标准**：统一多平台 `Release Build` 自动化发布（Windows / macOS / Linux / Android / iOS / GHCR 容器镜像）与 **10 语言文档**
+## 📌 关于我与工程理念
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <ul>
+        <li>🔭 <b>当前聚焦</b>：<b>Rust 系统工具</b>、<b>端到端加密网络</b>、<b>跨平台原生桌面（egui）与移动端（Kotlin / SwiftUI）</b></li>
+        <li>🧭 <b>架构标准</b>：坚持 <b>DDD 四层架构 + 多 Crate 并行 Cargo Workspace</b>，模块边界清晰、编译高效</li>
+        <li>🚀 <b>交付规范</b>：统一多平台 <code>Release Build</code> 自动化发布（Windows / macOS / Linux / Android / iOS / GHCR 镜像）与 <b>10 国语言文档</b></li>
+        <li>🧩 <b>代表方向</b>：无账号桌面效率工具、零信任远程协作、家庭智能感知、单二进制 Web 后端与后端知识体系</li>
+      </ul>
+    </td>
+    <td width="45%" valign="top">
+
+> [!TIP]
+> **Local-First（本地优先）承诺**
+>
+> 本主页下所有实用软件均优先追求：
+> - **无账号 · 无订阅 · 无遥测**，核心能力开箱即用
+> - 敏感凭据走系统安全存储（如 Windows DPAPI）或端到端加密（Noise / ChaCha20-Poly1305）
+> - 能用原生与单二进制解决的问题，尽量不塞入沉重运行时
+
+    </td>
+  </tr>
+</table>
+
+---
+
+## ✨ 核心指标
+
+<div align="center">
+
+| 开源项目 | Rust Crates | 目标平台 | 多语言文档 | 遥测追踪 |
+| :---: | :---: | :---: | :---: | :---: |
+| **`10`** 个公开仓库 | **`70+`** 模块化 Crate | **`6`** 端覆盖（Win / macOS / Linux / Android / iOS / Web） | **`10`** 国语言 README | **`0`** 零上报 |
+
+</div>
 
 ---
 
@@ -38,73 +80,73 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🖼️ <a href="https://github.com/shuying-code/wallpaper-rs">wallpaper-rs</a></h3>
+      <p><b>跨平台壁纸与多域工作台（17-Crate · Aurora Glass v3）</b><br />
+      静态/动态壁纸库 · 音乐馆与本地播放 · 51 路电视直播 · 华硕 Aura / ATK 键盘 / EM915 鼠标灯效 · 本地人脸感知 · 集成 Aurora 远程桌面子栈，零 Electron。</p>
+      <p>
+        <a href="https://github.com/shuying-code/wallpaper-rs/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/wallpaper-rs?style=flat-square&color=2f6fed&label=release" /></a>
+        <img alt="MIT" src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" />
+        <img alt="Stars" src="https://img.shields.io/github/stars/shuying-code/wallpaper-rs?style=flat-square&color=f59e0b" />
+      </p>
+      <p><a href="https://github.com/shuying-code/wallpaper-rs/releases/latest">📥 下载最新版</a> · <a href="https://github.com/shuying-code/wallpaper-rs">📦 源码</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🔗 <a href="https://github.com/shuying-code/dynlink-rs">dynlink-rs</a></h3>
-      <p><b>动态公网 IP 零空窗无感切换引擎（v2.0）</b><br />
+      <p><b>动态公网 IP 零空窗无感切换引擎（v2.0 · 10-Crate）</b><br />
       EMQX + OSS 双信标、纯 Rust <code>DLK1/DLKK</code> 密码学协议、4 MiB ARQ 漫游 UDP 隧道；内置 React Web 控制台、<code>egui</code> 桌面端与 C/Mobile FFI。</p>
       <p>
         <a href="https://github.com/shuying-code/dynlink-rs/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/dynlink-rs?style=flat-square&color=2f6fed&label=release" /></a>
         <img alt="MIT" src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" />
         <img alt="10-Crate" src="https://img.shields.io/badge/Rust-10--Crate-000000?style=flat-square&logo=rust&logoColor=white" />
       </p>
-      <p><a href="https://github.com/shuying-code/dynlink-rs/releases/latest">下载最新版</a> · <a href="https://github.com/shuying-code/dynlink-rs">源码</a> · <a href="https://github.com/shuying-code/dynlink-rs/blob/main/docs/%E5%8A%A8%E6%80%81%E5%85%AC%E7%BD%91IP%E9%9B%B6%E7%A9%BA%E7%AA%97%E6%97%A0%E6%84%9F%E5%88%87%E6%8D%A2%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.md">技术规范</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖼️ <a href="https://github.com/shuying-code/wallpaper-rs">wallpaper-rs</a></h3>
-      <p><b>跨平台壁纸与多域工作台（五合一）</b><br />
-      静态/动态壁纸库 · 音乐/视频/51 路电视直播 · 华硕 Aura / 键鼠 HID 灯效 · 本地人脸感知自动锁屏，覆盖 Win / macOS / Linux / Android。</p>
-      <p>
-        <a href="https://github.com/shuying-code/wallpaper-rs/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/wallpaper-rs?style=flat-square&color=2f6fed&label=release" /></a>
-        <img alt="MIT" src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" />
-        <img alt="Stars" src="https://img.shields.io/github/stars/shuying-code/wallpaper-rs?style=flat-square&color=f59e0b" />
-      </p>
-      <p><a href="https://github.com/shuying-code/wallpaper-rs/releases/latest">下载最新版</a> · <a href="https://github.com/shuying-code/wallpaper-rs">源码</a></p>
+      <p><a href="https://github.com/shuying-code/dynlink-rs/releases/latest">📥 下载最新版</a> · <a href="https://github.com/shuying-code/dynlink-rs">📦 源码</a> · <a href="https://github.com/shuying-code/dynlink-rs/blob/main/docs/%E5%8A%A8%E6%80%81%E5%85%AC%E7%BD%91IP%E9%9B%B6%E7%A9%BA%E7%AA%97%E6%97%A0%E6%84%9F%E5%88%87%E6%8D%A2%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.md">📖 技术规范</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🛰️ <a href="https://github.com/shuying-code/aurora-desk">aurora-desk</a></h3>
-      <p><b>Noise 端到端加密远程桌面（11-Crate）</b><br />
-      <code>Noise_XXpsk3</code> 零信任中继 + QUIC P2P 直连优先；WGC 64×64 脏矩形传输、剪贴板/文件加密传输，含 WASM 浏览器与 Android 端。</p>
+      <p><b>Noise 端到端加密远程桌面（11-Member Workspace）</b><br />
+      <code>Noise_XXpsk3</code> 零信任中继 + QUIC P2P 直连优先；WGC 64×64 脏矩形局部更新、剪贴板/文件加密传输，含 WASM 浏览器 <code>/app</code> 与 Android 控制端。</p>
       <p>
         <a href="https://github.com/shuying-code/aurora-desk/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/aurora-desk?style=flat-square&color=2f6fed&label=release" /></a>
         <img alt="Non-Commercial" src="https://img.shields.io/badge/license-Non--Commercial_(planned)-f59e0b?style=flat-square" />
       </p>
-      <p><a href="https://github.com/shuying-code/aurora-desk/releases/latest">下载最新版</a> · <a href="https://github.com/shuying-code/aurora-desk">源码</a> <sub>（实机验证目前仅限 Windows）</sub></p>
+      <p><a href="https://github.com/shuying-code/aurora-desk/releases/latest">📥 下载最新版</a> · <a href="https://github.com/shuying-code/aurora-desk">📦 源码</a> <sub>（实机验证目前仅限 Windows）</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>📺 <a href="https://github.com/shuying-code/ysp-live">ysp-live</a></h3>
-      <p><b>多端电视直播播放器（Win / Android / iOS）</b><br />
-      隐藏 WebView 完成官方页面鉴权，已验证频道走 libmpv / AVPlayer 原生硬解，其余官方页内回退；支持 D-pad 抽屉与当天 EPG。</p>
+      <p><b>多端电视直播播放器（Android TV / 手机 / iOS / Win / macOS / Linux）</b><br />
+      内置 85 路频道种子（72 路免费），隐藏 WebView 官方鉴权，已验证频道走 libmpv / AVPlayer / mpv 原生硬解，支持 D-pad 抽屉、当天 EPG 与 10 语言界面。</p>
       <p>
         <a href="https://github.com/shuying-code/ysp-live/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/ysp-live?style=flat-square&color=2f6fed&label=release" /></a>
         <img alt="MIT" src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" />
         <img alt="Stars" src="https://img.shields.io/github/stars/shuying-code/ysp-live?style=flat-square&color=f59e0b" />
       </p>
-      <p><a href="https://github.com/shuying-code/ysp-live/releases/latest">下载最新版</a> · <a href="https://github.com/shuying-code/ysp-live">源码</a> · <a href="https://github.com/shuying-code/ysp-live/blob/main/docs/LANGUAGE_AND_MODULES.md">模块选型</a></p>
+      <p><a href="https://github.com/shuying-code/ysp-live/releases/latest">📥 下载最新版</a> · <a href="https://github.com/shuying-code/ysp-live">📦 源码</a> · <a href="https://github.com/shuying-code/ysp-live/blob/main/docs/LANGUAGE_AND_MODULES.md">📖 模块选型</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🗄️ <a href="https://github.com/shuying-code/navicat-rs">navicat-rs</a></h3>
-      <p><b>跨平台数据库管理客户端（7-Crate）</b><br />
-      SQLite + PostgreSQL 多引擎、内联编辑、Explain 计划树、ER 图与可视化查询构建器、6 套主题；全部本地功能免费开放。</p>
+      <p><b>跨平台数据库管理客户端（7-Crate · 单文件零 WebView）</b><br />
+      SQLite + PostgreSQL 多引擎、内联编辑、Explain 计划树、ER 图、可视化查询构建器、模型同步、数据泵与 6 套高对比主题；全部本地功能免费开放。</p>
       <p>
         <a href="https://github.com/shuying-code/navicat-rs/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/navicat-rs?style=flat-square&color=2f6fed&label=release" /></a>
         <img alt="MIT" src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" />
         <img alt="Stars" src="https://img.shields.io/github/stars/shuying-code/navicat-rs?style=flat-square&color=f59e0b" />
       </p>
-      <p><a href="https://github.com/shuying-code/navicat-rs/releases/latest">下载最新版</a> · <a href="https://github.com/shuying-code/navicat-rs">源码</a></p>
+      <p><a href="https://github.com/shuying-code/navicat-rs/releases/latest">📥 下载最新版</a> · <a href="https://github.com/shuying-code/navicat-rs">📦 源码</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📮 <a href="https://github.com/shuying-code/postman-rs">postman-rs</a></h3>
       <p><b>本地化 API 客户端（CLI + egui GUI · 8-Crate）</b><br />
-      兼容 Postman Collection v2.1，支持变量体系、脚本断言、Collection Runner、WebSocket / SSE / MQTT / GraphQL 与 13 语言代码生成。</p>
+      兼容 Postman Collection v2.1，支持多作用域变量、<code>pm.test</code> 断言、数据驱动 Runner、WebSocket / SSE / MQTT / GraphQL、Mock 压测与 13 语言代码生成。</p>
       <p>
         <a href="https://github.com/shuying-code/postman-rs/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/postman-rs?style=flat-square&color=2f6fed&label=release" /></a>
         <img alt="MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-10b981?style=flat-square" />
         <img alt="Stars" src="https://img.shields.io/github/stars/shuying-code/postman-rs?style=flat-square&color=f59e0b" />
       </p>
-      <p><a href="https://github.com/shuying-code/postman-rs/releases/latest">下载最新版</a> · <a href="https://github.com/shuying-code/postman-rs">源码</a></p>
+      <p><a href="https://github.com/shuying-code/postman-rs/releases/latest">📥 下载最新版</a> · <a href="https://github.com/shuying-code/postman-rs">📦 源码</a></p>
     </td>
   </tr>
 </table>
@@ -117,15 +159,15 @@
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/shuying-code/wallpaper-rs">
-        <img src="https://raw.githubusercontent.com/shuying-code/wallpaper-rs/main/assets/screenshot-online.png?v=0.15.4" width="100%" alt="wallpaper-rs — 网上壁纸库" />
+        <img src="https://raw.githubusercontent.com/shuying-code/wallpaper-rs/main/assets/screenshot-online.png" width="100%" alt="wallpaper-rs — 网上壁纸库" />
       </a>
-      <br /><sub><b>wallpaper-rs</b> · 网上壁纸库与多域工作台</sub>
+      <br /><sub><b>wallpaper-rs</b> · Aurora Glass 网上壁纸库</sub>
     </td>
     <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/shuying-code/tv-guard">
-        <img src="https://raw.githubusercontent.com/shuying-code/tv-guard/main/assets/screenshot-dashboard.png" width="100%" alt="tv-guard — 本地 Web 控制台" />
+      <a href="https://github.com/shuying-code/wallpaper-rs">
+        <img src="https://raw.githubusercontent.com/shuying-code/wallpaper-rs/main/assets/screenshot-lighting.png" width="100%" alt="wallpaper-rs — 硬件灯效" />
       </a>
-      <br /><sub><b>tv-guard</b> · 儿童电视距离守护本地控制台</sub>
+      <br /><sub><b>wallpaper-rs</b> · 外设硬件灯效与 Aura Sync</sub>
     </td>
   </tr>
   <tr>
@@ -136,13 +178,57 @@
       <br /><sub><b>navicat-rs</b> · 跨平台数据库管理客户端</sub>
     </td>
     <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/shuying-code/navicat-rs">
+        <img src="https://raw.githubusercontent.com/shuying-code/navicat-rs/main/assets/themes.png" width="100%" alt="navicat-rs — 多套主题" />
+      </a>
+      <br /><sub><b>navicat-rs</b> · 6 套高对比度主题</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/shuying-code/tv-guard">
+        <img src="https://raw.githubusercontent.com/shuying-code/tv-guard/main/assets/screenshot-dashboard.png" width="100%" alt="tv-guard — 本地 Web 控制台" />
+      </a>
+      <br /><sub><b>tv-guard</b> · 儿童电视距离守护本地控制台</sub>
+    </td>
+    <td width="50%" align="center" valign="middle">
       <a href="https://github.com/shuying-code/ysp-live">
         <img src="https://raw.githubusercontent.com/shuying-code/ysp-live/main/ios/YspLive/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" width="128" alt="YSP Live" />
       </a>
-      <br /><br /><sub><b>ysp-live</b> · Android TV / 手机 / iOS / Windows 直播客户端</sub>
+      <br /><br /><sub><b>ysp-live</b> · Android TV / 手机 / iOS / 桌面端直播客户端</sub>
     </td>
   </tr>
 </table>
+
+---
+
+## 🗺️ 开源生态全景
+
+```mermaid
+flowchart LR
+    Core["shuying-code (Local-First · Rust 生态)"]
+
+    Core --> Media["桌面与影音"]
+    Core --> Net["网络与远控"]
+    Core --> Tools["开发者工具"]
+    Core --> Web["单二进制 Web 后端"]
+    Core --> AI["边缘 AI 与知识体系"]
+
+    Media --> W["wallpaper-rs (17-Crate)"]
+    Media --> Y["ysp-live (Rust/Kotlin/Swift)"]
+
+    Net --> D["dynlink-rs (10-Crate)"]
+    Net --> A["aurora-desk (11-Member)"]
+
+    Tools --> N["navicat-rs (7-Crate)"]
+    Tools --> P["postman-rs (8-Crate)"]
+
+    Web --> R["rwms (5-Crate DDD)"]
+    Web --> B["blog-rs (DDD 双端 PWA)"]
+
+    AI --> T["tv-guard (6-Crate ONNX)"]
+    AI --> K["programming-knowledge-base"]
+```
 
 ---
 
@@ -152,18 +238,29 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 🌐 网络 | [dynlink-rs](https://github.com/shuying-code/dynlink-rs) | 动态公网 IP 零空窗无感切换引擎（双信标 + ARQ 隧道） | Rust · Axum · React · egui · MQTT | MIT | [Latest](https://github.com/shuying-code/dynlink-rs/releases/latest) |
 | 🛰️ 远控 | [aurora-desk](https://github.com/shuying-code/aurora-desk) | Noise 端到端加密远控，P2P 直连优先 + WASM 控制端 | Rust · Axum · QUIC · WASM · wgpu | Planned NC | [Latest](https://github.com/shuying-code/aurora-desk/releases/latest) |
-| 🖥️ 桌面 | [wallpaper-rs](https://github.com/shuying-code/wallpaper-rs) | 壁纸 · 音乐 · 视频直播 · 硬件灯效 · 人脸感知五合一 | Rust · egui · mpv · ONNX | MIT | [Latest](https://github.com/shuying-code/wallpaper-rs/releases/latest) |
+| 🖥️ 桌面 | [wallpaper-rs](https://github.com/shuying-code/wallpaper-rs) | 壁纸 · 音乐 · 视频直播 · 硬件灯效 · 人脸感知 · 远控子栈 | Rust · egui · mpv · ONNX | MIT | [Latest](https://github.com/shuying-code/wallpaper-rs/releases/latest) |
 | 📺 影音 | [ysp-live](https://github.com/shuying-code/ysp-live) | 多端电视直播客户端，官方鉴权 + 原生播放与回退 | Rust · Kotlin · Swift · libmpv | MIT | [Latest](https://github.com/shuying-code/ysp-live/releases/latest) |
 | 🚸 AI | [tv-guard](https://github.com/shuying-code/tv-guard) | 儿童电视距离守护：人体检测 + 语音提醒 + 自动暂停 | Rust · YOLOv8n · ONNX · ADB | MIT | [Latest](https://github.com/shuying-code/tv-guard/releases/latest) |
 | 📮 工具 | [postman-rs](https://github.com/shuying-code/postman-rs) | 本地化 API 客户端（`pmrs` CLI + `pmrs-gui` 桌面端） | Rust · egui · 8-Crate | MIT/Apache | [Latest](https://github.com/shuying-code/postman-rs/releases/latest) |
 | 🗄️ 工具 | [navicat-rs](https://github.com/shuying-code/navicat-rs) | 跨平台数据库管理客户端，6 套主题、全部功能免费 | Rust · egui · 7-Crate | MIT | [Latest](https://github.com/shuying-code/navicat-rs/releases/latest) |
-| 📦 后端 | [rwms](https://github.com/shuying-code/rwms) | 仓库管理系统：内置 10 页 Web UI 与 JWT，单二进制 | Rust · Axum · SeaORM · SQLite | MIT | [Latest](https://github.com/shuying-code/rwms/releases/latest) |
+| 📦 后端 | [rwms](https://github.com/shuying-code/rwms) | 仓库管理系统：内置 Web UI 与 JWT，单二进制 | Rust · Axum · SeaORM · SQLite | MIT | [Latest](https://github.com/shuying-code/rwms/releases/latest) |
 | 📝 后端 | [blog-rs](https://github.com/shuying-code/blog-rs) | 个人博客系统：DDD 四层 + C/B 双端 PWA + Docker | Rust · Axum · SeaORM · SQLite | MIT | [Latest](https://github.com/shuying-code/blog-rs/releases/latest) |
 | 📚 知识 | [programming-knowledge-base](https://github.com/shuying-code/programming-knowledge-base) | Java / Go / Rust 笔记、面试题、框架实战与 GC 对比 | Markdown · docx · km · Axum | MIT | [Latest](https://github.com/shuying-code/programming-knowledge-base/releases/latest) |
 
 ---
 
 ## 🔍 项目详细架构（按需展开）
+
+<details>
+<summary><b>🖼️ wallpaper-rs</b> — 跨平台壁纸与多域工作台（17-Crate Workspace）</summary>
+
+- **Aurora Glass v3 皮肤**：深色「深空驾驶舱」与浅色「月雾玻璃」双主题，支持 Win11 Mica 材质与玻璃质感分级。
+- **网上壁纸库 & 动态壁纸**：聚合必应每日 4K / 彼岸图网（静态）与 MoeWalls / MotionBGs（动态）；Win / macOS / Linux-X11 桌面图标层之下自建宿主 + mpv 循环播放，Android 走 `VideoWallpaperService`。
+- **音乐 / 视频 / 电视直播**：本地媒体库 + 咪咕 / 米兔 / 歌曲宝免费音乐馆；Windows 提供 51 路央视 / 卫视直播（WebView2 官方鉴权 + mpv 原生播放）。
+- **硬件域（Windows）**：华硕 Aura COM 灯效与 Fan Xpert 只读；私有 HID 直连 ATK YOGO75 PRO 键盘与达尔优 EM915 鼠标。
+- **本地人脸感知**：内嵌 YuNet + 按需下载 SFace / ArcFace 双模型多帧融合，Windows 优先 ONNX Runtime DirectML、回退 `tract-onnx` CPU。
+- **集成远程桌面子栈**：包含 `aurora-proto` / `aurora-p2p` / `aurora-client-core` / `aurora-video` / `aurora-viewer` / `aurora-host` / `wp-engine-remote` 7 个 Crate。
+</details>
 
 <details>
 <summary><b>🔗 dynlink-rs</b> — 动态公网 IP 零空窗无感切换引擎（10-Crate Workspace）</summary>
@@ -176,40 +273,30 @@
 </details>
 
 <details>
-<summary><b>🖼️ wallpaper-rs</b> — 跨平台壁纸与多域工作台（Rust + egui）</summary>
-
-- **网上壁纸库**：聚合必应每日 4K · 彼岸图网（静态）与 MoeWalls · MotionBGs（动态），一次搜索全部站点，一键设为桌面 / 锁屏 / 动态壁纸。
-- **动态壁纸**：Windows / macOS / Linux-X11 桌面图标层之下自建宿主 + mpv 循环播放；Android 走 `VideoWallpaperService`；休眠唤醒自动重建。
-- **音乐 / 视频 / 电视直播**：本地媒体库 + 聚合免费在线音乐库；Windows 提供 51 路央视 / 卫视直播（WebView2 官方鉴权 + mpv 原生播放）。
-- **硬件域（Windows）**：华硕 Aura COM 灯效与 Fan Xpert 只读；私有 HID 直连 ATK YOGO75 PRO 键盘与达尔优 EM915 鼠标。
-- **本地人脸识别智能感知**：YuNet + SFace / ArcFace 双模型多帧融合，Windows 优先 DirectML、回退 `tract-onnx`；特征仅存本机。
-</details>
-
-<details>
 <summary><b>🛰️ aurora-desk</b> — 端到端加密远程桌面（11-Member Workspace）</summary>
 
 - **零信任中继**：`Noise_XXpsk3_25519_ChaChaPoly_BLAKE2s` 握手，PSK 由密码 + 会话码经 Argon2id 派生；中继仅转发密文。
 - **P2P 直连优先**：内置 UDP rendezvous / STUN 打洞 + QUIC（Quinn），失败或 5 秒无数据自动回退 WebSocket 中继。
-- **低延迟画面管线**：Windows WGC 抓屏 + 64×64 脏矩形局部更新 + `wgpu` DX12 渲染，可选 FFmpeg H.264。
-- **会话能力**：桌面客户端（托盘 / 自启）、同源 `/app` WASM 浏览器端、`/admin` 管理端、Android 控制端；剪贴板双向同步、加密文件传输（SHA-256 校验）、本地录屏、密码失败在线锁定。
-- > 非生产版：实机验证目前仅在 Windows 完成，macOS / Linux 尚未验收。
+- **低延迟画面管线**：Windows WGC 持续抓屏 + 64×64 脏矩形局部更新 + 向日葵式单帧在途背压管线，静止画面零视频流量。
+- **会话能力**：桌面客户端（托盘 / 自启 / 本机浏览器工作台）、同源 `/app` WASM 浏览器端、`/admin` 管理端、Android 控制端；剪贴板双向同步、加密文件传输（SHA-256 校验）、本地录屏、密码失败在线锁定。
+- **验证状态**：非生产版，实机验证目前仅在 Windows 完成，macOS / Linux 尚未验收。
 </details>
 
 <details>
-<summary><b>📺 ysp-live</b> — Android TV / 手机 / iOS / Windows 直播客户端</summary>
+<summary><b>📺 ysp-live</b> — Android TV / 手机 / iOS / Windows / macOS / Linux 直播客户端</summary>
 
-- **隐藏 WebView 官方鉴权**：不伪造签名，让官方页面自身完成 `token` / `ysign` 等易变逻辑。
-- **原生播放 + 官方回退**：Android 用 libmpv，iOS 用 AVPlayer，Windows 复用 mpv（IPC）；支持 D-pad 频道抽屉、当天 EPG、后台播放与 Kiosk 变体。
-- **模块分层**：`ysp-core`（共享校验）、`ysp-android-jni`（Kotlin 桥接）、`ysp-desktop*`（Windows）。
-- > 仅用于播放器技术验证，不提供内容授权；不支持 DRM / 付费 / 地区限制绕过。
+- **多源入口**：内置 85 路频道种子（40 路央视、24 路卫视、18 路广东荔枝网、3 路凤凰秀），过滤 VIP/付费档后展示 72 路免费频道。
+- **隐藏 WebView 官方鉴权**：不伪造签名，让官方页面自身完成 `cKey` / `signature` / `token` / `ysign` 等易变逻辑。
+- **原生播放 + 官方回退**：Android 用 libmpv，iOS 用 AVPlayer，Windows 复用 mpv（IPC）；支持 D-pad 频道抽屉、当天 EPG、10 语言界面、后台播放与 Kiosk 变体。
+- **合规边界**：仅用于播放器技术验证，不提供内容授权；不支持 DRM / 付费 / 地区限制绕过。
 </details>
 
 <details>
-<summary><b>🚸 tv-guard</b> — 本地优先儿童电视距离守护系统</summary>
+<summary><b>🚸 tv-guard</b> — 本地优先儿童电视距离守护系统（6-Crate Workspace）</summary>
 
-- **全人体检测**：YOLOv8n ONNX，背对 / 侧对镜头也能识别进入近区的孩子。
-- **近区多边形 + 分级语音提醒**：控制台画面点选 4–8 个点按脚点判定；先提醒、超时再暂停/遮挡电视，离开自动恢复。
-- **联动方式**：Android TV/盒子 ADB、Roku、HTTP Webhook、HDMI-CEC 命令模板；默认仅监听 `127.0.0.1:47831`。
+- **全人体检测**：YOLOv8n ONNX（DirectML 加速），背对 / 侧对 / 低头场景也能识别进入近区的孩子。
+- **近区多边形 + 分级状态机**：控制台画面点选 4–8 个点按脚点判定；`监控 → 语音提醒 → 暂停/遮挡 → 冷却 → 恢复`。
+- **联动方式**：Android TV/盒子 ADB、Roku ECP、HTTP Webhook、HDMI-CEC 命令模板；默认仅监听 `127.0.0.1:47831`。
 </details>
 
 <details>
@@ -222,7 +309,7 @@
 <details>
 <summary><b>📦 rwms & 📝 blog-rs</b> — Axum + SeaORM + SQLite 单二进制 Web 后端</summary>
 
-- **rwms（5-Crate DDD）**：物资 / 分类 / 仓库 / 供应商 / 客户 / 出入库审核 / 库存查询；自带 10 个原生 HTML/CSS/JS 页面、JWT、Inno Setup 与 GHCR 镜像。
+- **rwms（5-Crate DDD）**：物资 / 分类 / 仓库 / 供应商 / 客户 / 出入库审核 / 库存查询；自带原生 HTML/CSS/JS 管理页面、JWT、Inno Setup 与 GHCR 镜像。
 - **blog-rs（DDD 四层）**：C 端博客前台 + B 端管理后台（双端 PWA 离线缓存）；文章 CRUD / 状态 / 置顶 / 归档 / 菜单树 / 评论审核 / 仪表盘；已配备 CI、多阶段 Dockerfile 与跨平台 `Release Build`。
 </details>
 
@@ -284,7 +371,7 @@
 - 🔐 **安全漏洞报告**：请使用对应仓库的 **Security Advisory** 私密通道联系维护者。
 - ⭐ 如果这些本地优先工具对你有所帮助，欢迎点个 Star 支持！
 
-<br />
+<p align="right">(<a href="#readme-top">⬆ 返回顶部</a>)</p>
 
 <div align="center">
   <picture>
