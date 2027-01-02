@@ -1,16 +1,62 @@
-### 👋 你好，我是 shuying-code
+### 👋 你好，我是疏影（shuying-code）
 
 > 疏影横斜水清浅，暗香浮动月黄昏。以代码为笔，写自己的山水。
 
 <p>
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-主力语言-000000?logo=rust&logoColor=white">
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-Android-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-iOS-F05138?logo=swift&logoColor=white">
-  <img alt="egui" src="https://img.shields.io/badge/GUI-egui%20%2F%20eframe-2f6fed">
-  <img alt="Axum" src="https://img.shields.io/badge/Web-Axum%20%2B%20SeaORM-5a3fc0">
+  <a href="https://github.com/shuying-code?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/shuying-code?label=Followers&style=flat-square&color=2f6fed"></a>
+  <a href="https://github.com/shuying-code?tab=repositories"><img alt="Total Stars" src="https://img.shields.io/github/stars/shuying-code?affiliations=OWNER&style=flat-square&color=f59e0b&label=Stars"></a>
+  <a href="https://github.com/shuying-code?tab=repositories"><img alt="Public Repos" src="https://img.shields.io/badge/公开项目-10%20个仓库-10b981?style=flat-square"></a>
 </p>
 
-偏爱 **本地优先、无账号、无订阅、无遥测** 的工具软件；项目多采用 **DDD 分层 + 多 Crate 并行 Cargo Workspace**，并由统一的 `Release Build` 工作流自动打包多平台产物。
+<p>
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-主力语言-000000?logo=rust&logoColor=white&style=flat-square">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-Android-7F52FF?logo=kotlin&logoColor=white&style=flat-square">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-iOS-F05138?logo=swift&logoColor=white&style=flat-square">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Web-3178C6?logo=typescript&logoColor=white&style=flat-square">
+  <img alt="Java" src="https://img.shields.io/badge/Java-Backend-ED8B00?logo=openjdk&logoColor=white&style=flat-square">
+  <img alt="Go" src="https://img.shields.io/badge/Go-Backend-00ADD8?logo=go&logoColor=white&style=flat-square">
+  <img alt="egui" src="https://img.shields.io/badge/GUI-egui%20%2F%20eframe-2f6fed?style=flat-square">
+  <img alt="Axum" src="https://img.shields.io/badge/Web-Axum%20%2B%20SeaORM-5a3fc0?style=flat-square">
+  <img alt="QUIC" src="https://img.shields.io/badge/Network-QUIC%20%2F%20Noise-0f766e?style=flat-square">
+  <img alt="ONNX" src="https://img.shields.io/badge/AI-YOLOv8%20%2F%20ONNX-6d28d9?style=flat-square">
+  <img alt="Docker" src="https://img.shields.io/badge/Deploy-Docker%20%2F%20GHCR-2496ED?logo=docker&logoColor=white&style=flat-square">
+</p>
+
+偏爱 **本地优先、无账号、无订阅、无遥测** 的实用工具软件；项目普遍采用 **DDD 四层架构 + 多 Crate 并行 Cargo Workspace**，配备统一的多平台 `Release Build` 自动化发布、GHCR 容器镜像与 10 语言文档。
+
+---
+
+## 🧭 项目全景导览（按领域分类）
+
+| 领域 | 项目 | 定位 |
+| --- | --- | --- |
+| 🌐 **网络与远控** | [dynlink-rs](#-最新旗舰项目--dynlink-rs) · [aurora-desk](#-远程桌面--aurora-desk) | 动态公网 IP 零空窗无感切换引擎 · 端到端加密远程桌面 |
+| 🖥️ **桌面与影音** | [wallpaper-rs](#-精选项目--wallpaper-rs) · [ysp-live](#-直播播放器--ysp-live) · [tv-guard](#-边缘-ai--tv-guard) | 五合一跨平台壁纸工作台 · 全平台电视直播 · 儿童观影距离守护 |
+| 🛠️ **开发者工具** | [postman-rs](#-api-客户端--postman-rs) · [navicat-rs](#-数据库客户端--navicat-rs) | 本地化 API 客户端（CLI + GUI）· 多引擎跨平台数据库客户端 |
+| 🧱 **Web 全栈** | [rwms](#-仓库管理--rwms) · [blog-rs](#-个人博客--blog-rs) | 单二进制仓库管理系统 · 双端 PWA 个人博客系统 |
+| 📚 **技术知识库** | [programming-knowledge-base](#-技术知识库--programming-knowledge-base) | Java / Go / Rust 笔记、面试题、框架实战与 GC 深度对比 |
+
+---
+
+## 🔗 最新旗舰项目 · [dynlink-rs](https://github.com/shuying-code/dynlink-rs)
+
+**动态公网 IP 零空窗无感切换引擎（v2.0 工程落地版）**，专为中国联通等家用动态公网宽带（IPv4/IPv6 动态重拨）、异地组网直连、NAS / SSH / 远程桌面零断流访问打造：
+
+- 📡 **双信标加密公告牌**：主信标纯 Rust **MQTT 3.1.1 TLS** 对接 **EMQX Serverless 国内站**（`Retain=true` / `QoS=1`）；备信标 **阿里云 OSS / 腾讯云 COS / S3**（纯 Rust AWS SigV4 + 防缓存直读）；另支持 Webhook 与离线 DemoLab。
+- 🔐 **纯 Rust 端到端密码学协议（零 C 依赖）**：`DLK1` 信标封包（ChaCha20-Poly1305 + AAD + Ed25519 + `SeqGuard` 防重放）与固定 **105 字节** `DLKK` 反向拍门包（防 UDP 放大反射攻击）。
+- 🚇 **用户态漫游 UDP 隧道（免 TUN / 免 Root）**：X25519 + HKDF-SHA256 + 64-bit 滑动防重放窗口 + **4 MiB RingBuffer ARQ**；内置本地端口转发、**SOCKS5 代理**、**Make-Before-Break 双 Socket 平滑排空**与可选 WireGuard 适配器。
+- ⚡ **毫秒级公网 IP 感知**：严格过滤 RFC1918 / CGNAT / 内网地址 + 纯 Rust **RFC 5389 UDP STUN** 探测与 NAT 行为判定 + 150ms 去抖。
+- 🖥️ **多形态交互**：`dynlink` CLI + **内嵌响应式 React/TypeScript Web 控制台** + 原生跨平台 `egui` 桌面端（`dynlink-desktop`）+ **C-ABI 动态/静态库**（`dynlink-ffi` + `dynlink.h` 供 Android / iOS / Flutter 接入）。
+- 🧱 **10-Crate Cargo Workspace**：`proto` / `crypto` / `detector` / `beacon` / `tunnel` / `core` / `webui` / `cli` / `desktop` / `ffi` 分层清晰，附带完整技术规范与三平台 CI。
+
+<p align="center">
+  <a href="https://github.com/shuying-code/dynlink-rs/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/shuying-code/dynlink-rs/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/shuying-code/dynlink-rs/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/dynlink-rs?color=blue&label=%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88"></a>
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Docker%20%7C%20FFI-2f6fed">
+  <a href="https://github.com/shuying-code/dynlink-rs/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-green"></a>
+</p>
+
+➡️ **[下载最新版](https://github.com/shuying-code/dynlink-rs/releases/latest)**　·　**[查看源码](https://github.com/shuying-code/dynlink-rs)**　·　**[技术规范](https://github.com/shuying-code/dynlink-rs/blob/main/docs/%E5%8A%A8%E6%80%81%E5%85%AC%E7%BD%91IP%E9%9B%B6%E7%A9%BA%E7%AA%97%E6%97%A0%E6%84%9F%E5%88%87%E6%8D%A2%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88.md)**
 
 ---
 
@@ -42,7 +88,7 @@
 
 ---
 
-## 🛰️ 新项目 · [aurora-desk](https://github.com/shuying-code/aurora-desk)
+## 🛰️ 远程桌面 · [aurora-desk](https://github.com/shuying-code/aurora-desk)
 
 **端到端加密远程桌面**，用 **Rust** 编写，单个桌面应用提供「连接远程 / 允许被控 / 设置 / 帮助」四个入口，服务端为单二进制 `aurora-server`：
 
@@ -65,7 +111,7 @@
 
 ---
 
-## 📺 [ysp-live](https://github.com/shuying-code/ysp-live)
+## 📺 直播播放器 · [ysp-live](https://github.com/shuying-code/ysp-live)
 
 <p align="center">
   <a href="https://github.com/shuying-code/ysp-live">
@@ -94,7 +140,7 @@
 
 ---
 
-## 🚸 [tv-guard](https://github.com/shuying-code/tv-guard)
+## 🚸 边缘 AI · [tv-guard](https://github.com/shuying-code/tv-guard)
 
 <p align="center">
   <a href="https://github.com/shuying-code/tv-guard">
@@ -122,7 +168,7 @@
 
 ---
 
-## 📮 [postman-rs](https://github.com/shuying-code/postman-rs)
+## 📮 API 客户端 · [postman-rs](https://github.com/shuying-code/postman-rs)
 
 **本地化、无账号、无付费的 Postman 风格 API 客户端**（Windows / macOS / Linux），用 **Rust + egui/eframe** 编写，同时提供 CLI（`pmrs`）与纯 Rust 桌面 GUI（`pmrs-gui`），兼容 **Postman Collection v2.1**：
 
@@ -143,7 +189,7 @@
 
 ---
 
-## 🗄️ [navicat-rs](https://github.com/shuying-code/navicat-rs)
+## 🗄️ 数据库客户端 · [navicat-rs](https://github.com/shuying-code/navicat-rs)
 
 <p align="center">
   <a href="https://github.com/shuying-code/navicat-rs">
@@ -171,7 +217,7 @@
 
 ---
 
-## 📦 [rwms](https://github.com/shuying-code/rwms)
+## 📦 仓库管理 · [rwms](https://github.com/shuying-code/rwms)
 
 **本地化、单文件、零外部数据库依赖的仓库管理系统（WMS）**，用 **Rust + Axum + SeaORM + SQLite** 构建，开箱即用：
 
@@ -192,25 +238,27 @@
 
 ---
 
-## 📝 [blog-rs](https://github.com/shuying-code/blog-rs)
+## 📝 个人博客 · [blog-rs](https://github.com/shuying-code/blog-rs)
 
 **Rust 个人博客系统**，基于 **Axum 0.7 + SeaORM 0.12 + SQLite** 与 **DDD 四层架构**实现，内置 C 端博客前台与 B 端管理后台（均支持 PWA）：
 
 - 📰 **博客前台（C 端 PWA）**：已发布文章分页列表、按 Slug 查看详情、按年月聚合归档、树形导航菜单展示、游客发表评论与已审核评论分页展示，内置 `manifest.json` 与 `sw.js` 离线缓存。
 - 🛠️ **管理后台（B 端 PWA）**：站点统计仪表盘、文章增删改与状态切换（草稿 / 发布 / 归档）/ 置顶、树形导航菜单管理、评论按状态筛选与审核 / 标垃圾 / 删除、页面模板查询。
 - 🔐 **认证安全与自动化初始化**：JWT + 服务端 Token 缓存 + Bcrypt 密码哈希 + 管理员角色守卫；启动时自动建表、列迁移与模板种子数据初始化。
-- ⚙️ **开箱即用单二进制**：原生 HTML / CSS / ES Module 静态资源托管，支持 `application.yml` 与 `PORT` / `JWT_SECRET` / `APP_ENV` 环境变量覆盖、按天滚动日志，跨平台单二进制部署。
+- 🐳 **开箱即用与容器部署**：提供 `application.yml` + 环境变量覆盖、按天滚动日志、多阶段 `Dockerfile` 与 GitHub Actions CI / 多平台自动发布工作流（Windows / macOS Universal / Linux / GHCR）。
 
 <p align="center">
+  <a href="https://github.com/shuying-code/blog-rs/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/shuying-code/blog-rs/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/shuying-code/blog-rs/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/shuying-code/blog-rs?color=yellow"></a>
-  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20PWA-2f6fed">
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Docker%20%7C%20PWA-2f6fed">
+  <a href="https://github.com/shuying-code/blog-rs/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
-➡️ **[查看源码](https://github.com/shuying-code/blog-rs)**
+➡️ **[查看源码](https://github.com/shuying-code/blog-rs)**　·　**[Releases](https://github.com/shuying-code/blog-rs/releases)**
 
 ---
 
-## 📚 [programming-knowledge-base](https://github.com/shuying-code/programming-knowledge-base)
+## 📚 技术知识库 · [programming-knowledge-base](https://github.com/shuying-code/programming-knowledge-base)
 
 **面向后端开发的个人编程知识库**，围绕 **Java / Go / Rust** 三大方向系统整理，全部文档同步提供 Markdown（在线阅读）与 `.docx`（下载编辑）：
 
@@ -224,27 +272,43 @@
   <a href="https://github.com/shuying-code/programming-knowledge-base/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/shuying-code/programming-knowledge-base?color=blue&label=%E5%BD%92%E6%A1%A3%E7%89%88%E6%9C%AC"></a>
   <a href="https://github.com/shuying-code/programming-knowledge-base/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/shuying-code/programming-knowledge-base?color=yellow"></a>
   <img alt="Stack" src="https://img.shields.io/badge/stack-Java%20%7C%20Go%20%7C%20Rust-2f6fed">
-  <img alt="Format" src="https://img.shields.io/badge/format-Markdown%20%7C%20docx%20%7C%20km-5a3fc0">
+  <a href="https://github.com/shuying-code/programming-knowledge-base/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
 ➡️ **[在线阅读](https://github.com/shuying-code/programming-knowledge-base)**　·　**[用户操作手册](https://github.com/shuying-code/programming-knowledge-base/blob/main/00_%E7%B4%A2%E5%BC%95/%E7%94%A8%E6%88%B7%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C.md)**　·　**[归档下载](https://github.com/shuying-code/programming-knowledge-base/releases/latest)**
 
 ---
 
-## 🚀 全部公开项目
+## 🏗️ 工程架构与统一规范
 
-| 项目 | 类型 | 简介 | 技术栈 |
-| --- | --- | --- | --- |
-| [wallpaper-rs](https://github.com/shuying-code/wallpaper-rs) | 桌面 / 移动 | 壁纸 · 音乐 · 视频 · 硬件 · 人脸识别五合一工作台 | Rust · egui · mpv · ONNX |
-| [aurora-desk](https://github.com/shuying-code/aurora-desk) | 远程桌面 | Noise 端到端加密远控，P2P 直连优先、自动回退中继，含浏览器 WASM 控制端 | Rust · Axum · QUIC · WASM · wgpu |
-| [ysp-live](https://github.com/shuying-code/ysp-live) | 直播播放器 | Android TV / 手机 / iOS / Windows 直播客户端，官方鉴权 + 原生播放 | Rust · Kotlin · Swift · libmpv |
-| [tv-guard](https://github.com/shuying-code/tv-guard) | 边缘 AI | 儿童电视距离守护：人体检测 + 近区判定 + 语音提醒 + 电视暂停/遮挡 | Rust · YOLOv8n · ONNX |
-| [postman-rs](https://github.com/shuying-code/postman-rs) | 开发工具 | 本地化 Postman 风格 API 客户端：CLI（`pmrs`）+ GUI（`pmrs-gui`），兼容 Collection v2.1，支持脚本测试、WebSocket / SSE / MQTT | Rust · egui · 8-Crate |
-| [navicat-rs](https://github.com/shuying-code/navicat-rs) | 开发工具 | 跨平台数据库管理客户端：多引擎、查询 / 表设计器 / ER 图 / 查询构建器、6 套主题，全部功能免费 | Rust · egui · 7-Crate |
-| [rwms](https://github.com/shuying-code/rwms) | Web 后端 | 仓库管理系统：物资 / 仓库 / 供应商 / 客户 / 出入库 / 库存，内置 Web 前端与 JWT 认证，单二进制 | Rust · Axum · SeaORM · SQLite |
-| [blog-rs](https://github.com/shuying-code/blog-rs) | Web 后端 | 个人博客系统：DDD 四层架构，C 端博客前台 + B 端管理后台（均为 PWA），文章 / 菜单 / 评论审核 / 仪表盘 | Rust · Axum · SeaORM · SQLite · JWT |
-| [programming-knowledge-base](https://github.com/shuying-code/programming-knowledge-base) | 知识库 | Java / Go / Rust 知识笔记、面试题、框架实战与 GC / 内存碎片治理横向对比（10 语言 README） | Markdown · Axum 示例 |
+- **架构分层**：坚持 **DDD 四层架构**（`domain` / `application` / `infrastructure` / `interfaces`）与 **多 Crate 并行 Cargo Workspace**，边界清晰、职责内聚。
+- **本地优先**：无登录、无订阅、无遥测，敏感凭据优先使用系统安全存储（如 Windows DPAPI）或端到端加密（Noise / ChaCha20-Poly1305）。
+- **自动化交付**：统一使用 GitHub Actions `Release Build` 产出 Windows / macOS / Linux 多平台包、`SHA256SUMS.txt` 与 GHCR 容器镜像。
+- **国际化与社区规范**：主流项目统一配备 **10 种语言 README**、MIT 开源协议、`CONTRIBUTING.md`、`SECURITY.md`、Issue / PR 模板与 `.editorconfig`。
 
 ---
+
+## 🚀 全部公开项目一览
+
+| 项目 | 类型 | 简介 | 技术栈 | 协议 |
+| --- | --- | --- | --- | --- |
+| [dynlink-rs](https://github.com/shuying-code/dynlink-rs) | 网络隧道 | 动态公网 IP 零空窗无感切换引擎（双信标 + ARQ 漫游隧道 + Web/桌面/FFI） | Rust · Axum · React · egui · MQTT | MIT |
+| [wallpaper-rs](https://github.com/shuying-code/wallpaper-rs) | 桌面 / 移动 | 壁纸 · 音乐 · 视频 · 硬件 · 人脸识别五合一工作台 | Rust · egui · mpv · ONNX | MIT |
+| [aurora-desk](https://github.com/shuying-code/aurora-desk) | 远程桌面 | Noise 端到端加密远控，P2P 直连优先、自动回退中继，含 WASM 控制端 | Rust · Axum · QUIC · WASM · wgpu | Non-Commercial (planned) |
+| [ysp-live](https://github.com/shuying-code/ysp-live) | 直播播放器 | Android TV / 手机 / iOS / Windows 直播客户端，官方鉴权 + 原生播放 | Rust · Kotlin · Swift · libmpv | MIT |
+| [tv-guard](https://github.com/shuying-code/tv-guard) | 边缘 AI | 儿童电视距离守护：人体检测 + 近区判定 + 语音提醒 + 电视暂停/遮挡 | Rust · YOLOv8n · ONNX | MIT |
+| [postman-rs](https://github.com/shuying-code/postman-rs) | 开发工具 | 本地化 API 客户端：CLI（`pmrs`）+ GUI（`pmrs-gui`），兼容 Collection v2.1 | Rust · egui · 8-Crate | MIT / Apache-2.0 |
+| [navicat-rs](https://github.com/shuying-code/navicat-rs) | 开发工具 | 跨平台数据库管理客户端：多引擎、ER 图 / 查询构建器、6 套主题 | Rust · egui · 7-Crate | MIT |
+| [rwms](https://github.com/shuying-code/rwms) | Web 后端 | 仓库管理系统：基础资料 / 出入库 / 库存，内置 Web UI 与 JWT，单二进制 | Rust · Axum · SeaORM · SQLite | MIT |
+| [blog-rs](https://github.com/shuying-code/blog-rs) | Web 后端 | 个人博客系统：DDD 四层架构，C 端前台 + B 端后台（双端 PWA） | Rust · Axum · SeaORM · SQLite · Docker | MIT |
+| [programming-knowledge-base](https://github.com/shuying-code/programming-knowledge-base) | 知识库 | Java / Go / Rust 笔记、面试题、框架实战与 GC 深度对比（10 语言 README） | Markdown · docx · Axum 示例 | MIT |
+
+---
+
+## 📫 交流与反馈
+
+- Bug 反馈与功能建议请直接前往对应仓库的 **Issues** 页面提交（提交前请先脱敏密钥、密码与真实 IP）。
+- 安全漏洞请使用对应仓库的 **Security Advisory** 私密通道报告。
+- 如果这些开源工具对你有帮助，欢迎点一个 ⭐ Star 支持！
 
 <sub>🦀 Rust · 🤖 Kotlin · 🍎 Swift · 跨平台 · 本地优先 · 无遥测</sub>
