@@ -9,6 +9,12 @@
 
   <br />
 
+  <a href="https://github.com/shuying-code">
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=42&lines=Rust+Systems+%26+Cross-Platform+Open-Source+Builder;Local-First+%C2%B7+Zero-Telemetry+%C2%B7+DDD+Multi-Crate+Architecture;%E7%96%8F%E5%BD%B1%E6%A8%AA%E6%96%9C%E6%B0%B4%E6%B8%85%E6%B5%85+%C2%B7+%E4%BB%A5%E4%BB%A3%E7%A0%81%E4%B8%BA%E7%AC%94%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B1%B1%E6%B0%B4" />
+  </a>
+
+  <br />
+
   <p>
     <i>「疏影横斜水清浅，暗香浮动月黄昏。」</i><br />
     <b>以代码为笔，写自己的山水 —— 专注于 Rust 系统工具、端到端加密网络与跨平台原生体验。</b>
@@ -336,6 +342,16 @@ flowchart LR
 
 <br />
 
+| 分类 | 核心技术 |
+| :--- | :--- |
+| **语言与系统** | ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
+| **桌面 / 移动端 UI** | ![egui](https://img.shields.io/badge/egui%2Feframe-2F6FED?style=for-the-badge) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) |
+| **Web 与存储** | ![Axum](https://img.shields.io/badge/Axum-1F2937?style=for-the-badge&logo=rust&logoColor=white) ![SeaORM](https://img.shields.io/badge/SeaORM-10B981?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) |
+| **网络 / AI / 音视频** | ![QUIC](https://img.shields.io/badge/QUIC%20%2F%20Noise-5A3FC0?style=for-the-badge) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipsemosquitto&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white) ![mpv](https://img.shields.io/badge/libmpv%20%2F%20AVPlayer-4B2C5E?style=for-the-badge) |
+| **CI/CD 与容器** | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![WebAssembly](https://img.shields.io/badge/WASM-654FF0?style=for-the-badge&logo=webassembly&logoColor=white) |
+
+<br />
+
 | 支柱 | 实践标准 |
 | --- | --- |
 | 🧱 **架构分层** | 统一采用 DDD 四层架构（`domain` / `application` / `infrastructure` / `interfaces`）与多 Crate 并行 Cargo Workspace |
@@ -361,7 +377,31 @@ flowchart LR
     <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
     <img alt="Contribution Snake" src="assets/snake-dark.svg" width="100%" />
   </picture>
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shuying-code&theme=tokyo-night&hide_border=true&area=true&line=38BDF8&point=FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shuying-code&theme=github-compact&hide_border=true&area=true&line=2F6FED&point=1F2328" />
+    <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shuying-code&theme=tokyo-night&hide_border=true&area=true&line=38BDF8&point=FFFFFF" width="100%" />
+  </picture>
 </div>
+
+<br />
+
+<details>
+  <summary><kbd>📈 旗舰项目 Star History 趋势</kbd></summary>
+  <br />
+  <div align="center">
+    <a href="https://star-history.com/#shuying-code/ysp-live&shuying-code/navicat-rs&shuying-code/postman-rs&shuying-code/wallpaper-rs&shuying-code/dynlink-rs&Date">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=shuying-code/ysp-live,shuying-code/navicat-rs,shuying-code/postman-rs,shuying-code/wallpaper-rs,shuying-code/dynlink-rs&type=Date&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=shuying-code/ysp-live,shuying-code/navicat-rs,shuying-code/postman-rs,shuying-code/wallpaper-rs,shuying-code/dynlink-rs&type=Date" />
+        <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=shuying-code/ysp-live,shuying-code/navicat-rs,shuying-code/postman-rs,shuying-code/wallpaper-rs,shuying-code/dynlink-rs&type=Date" width="100%" />
+      </picture>
+    </a>
+  </div>
+</details>
 
 ---
 
